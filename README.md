@@ -47,7 +47,7 @@ The working directory is `/work`. The image runs as UID 1000, and any other UID 
 | Package | License | Repository |
 |---|---|---|
 | [ExifTool](https://exiftool.org/) | `(Artistic-1.0-Perl OR GPL-1.0-or-later) AND GPL-2.0-or-later AND CC-BY-4.0` | [randomcontainers/exiftool](https://github.com/randomcontainers/exiftool) |
-| [ImageMagick](https://imagemagick.org/) | `ImageMagick AND LGPL-3.0-or-later` | [randomcontainers/imagemagick](https://github.com/randomcontainers/imagemagick) |
+| [ImageMagick](https://imagemagick.org/) | `ImageMagick AND LGPL-3.0-or-later AND BSD-3-Clause` | [randomcontainers/imagemagick](https://github.com/randomcontainers/imagemagick) |
 
 ## Verifying
 
@@ -75,7 +75,7 @@ The images are rebuilt when a new image of a package above is published, for exa
 
 ## Licenses
 
-The image contents are licensed under `((Artistic-1.0-Perl OR GPL-1.0-or-later) AND GPL-2.0-or-later AND CC-BY-4.0) AND ImageMagick AND LGPL-3.0-or-later`. The version of each package is in `/usr/local/share/randomcontainers/<package>/version` and its license files are in `/usr/local/share/randomcontainers/<package>/licenses/`.
+The image contents are licensed under `((Artistic-1.0-Perl OR GPL-1.0-or-later) AND GPL-2.0-or-later AND CC-BY-4.0) AND ImageMagick AND LGPL-3.0-or-later AND BSD-3-Clause`. The version of each package is in `/usr/local/share/randomcontainers/<package>/version` and its license files are in `/usr/local/share/randomcontainers/<package>/licenses/`.
 
 Corresponding source:
 
